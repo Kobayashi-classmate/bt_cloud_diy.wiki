@@ -1,11 +1,11 @@
-# BiT面板第三方云端
-这是一个用php开发的BiT面板第三方云端站点程序。
+# 宝塔面板第三方云端
+这是一个用php开发的宝塔面板第三方云端站点程序。
 
-你可以使用此程序搭建属于自己的BiT面板第三方云端，实现最新版BiT面板私有化部署，不与BiT官方接口通信，满足隐私安全合规需求。同时还可以去除面板强制绑定账号，DIY面板功能等。
+你可以使用此程序搭建属于自己的宝塔面板第三方云端，实现最新版宝塔面板私有化部署，不与宝塔官方接口通信，满足隐私安全合规需求。同时还可以去除面板强制绑定账号，DIY面板功能等。
 
-网站后台管理可一键同步BiT官方的插件列表与增量更新插件包，还有云端使用记录、IP黑白名单、操作日志、定时任务等功能。
+网站后台管理可一键同步宝塔官方的插件列表与增量更新插件包，还有云端使用记录、IP黑白名单、操作日志、定时任务等功能。
 
-本项目自带的BiT安装包和更新包是8.0.x最新版，已修改适配此第三方云端，并且全开源，无so等加密文件。
+本项目自带 宝塔Linux面板、宝塔Windows面板、aaPanel面板、宝塔云监控 的最新版安装包和更新包，已修改适配此第三方云端，并且全开源，无so等加密文件。
 
 觉得该项目不错的可以给个Star~
 
@@ -24,7 +24,7 @@
 
 ## 部署方法
 
-- 下载最新版的Release包
+- [下载最新版的Release包](https://github.com/flucont/btcloud/releases)
 - 如果是下载的源码包，需要执行 `composer install --no-dev` 安装依赖，如果是下载的Release包，则不需要
 - 设置网站运行目录为`public`
 - 设置伪静态为`ThinkPHP`
@@ -40,19 +40,21 @@
 
 ## 更新方法
 
-- 下载最新版的Release包
+- [下载最新版的Release包](https://github.com/flucont/btcloud/releases)
 - 上传覆盖除data文件夹以外的全部文件
-- 后台使用批量替换工具->获取最新插件列表->修改Linux面板等版本号
+- 后台使用批量替换工具->获取最新插件列表->修改软件版本设置里面的版本号
 
 ## 其他
 
-- Linux面板官方更新包修改记录
+- [Linux面板官方更新包修改记录](https://github.com/Kobayashi-classmate/bt_cloud_diy/wiki/Linux%E9%9D%A2%E6%9D%BF)
 
-- Windows面板官方更新包修改记录
+- [Windows面板官方更新包修改记录](https://github.com/Kobayashi-classmate/bt_cloud_diy/wiki/Windows%E9%9D%A2%E6%9D%BF)
 
-- BiT云监控安装包修改记录
+- [aaPanel面板官方更新包修改记录](https://github.com/Kobayashi-classmate/bt_cloud_diy/wiki/aapanel)
 
-- BiT面板官方版与此第三方云端版对比：
+- [宝塔云监控安装包修改记录](https://github.com/Kobayashi-classmate/bt_cloud_diy/wiki/%E4%BA%91%E7%9B%91%E6%8E%A7)
+
+- 宝塔面板官方版与此第三方云端版对比：
 
   |            | 官方版                                                       | 此第三方云端版                                     |
   | ---------- | ------------------------------------------------------------ | -------------------------------------------------- |
