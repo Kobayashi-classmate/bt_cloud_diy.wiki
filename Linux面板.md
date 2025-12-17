@@ -1,6 +1,7 @@
 # Linux面板官方更新包修改记录
 
 查询最新版本号：https://www.bt.cn/api/panel/get_version?is_version=1
+
 宝塔Linux面板更新日志：https://www.bt.cn/new/update_log.html
 
 官方更新包下载链接：http://download.bt.cn/install/update/LinuxPanel-版本号.zip
